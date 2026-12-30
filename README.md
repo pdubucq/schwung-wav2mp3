@@ -11,7 +11,7 @@ Song Mode (and the sampler) write 44.1 kHz / 16-bit stereo WAVs — around 50 MB
 for a five-minute song. That is a lot to copy off the device just to keep or
 send a demo somewhere. This tool encodes them to **192 kbps** MP3s (about 7 MB
 per song) on the Move, so they are small enough to share — for example with
-[schwung-whatsapp](https://github.com/charlesvestal/schwung-whatsapp) straight
+[schwung-whatsapp](https://github.com/pdubucq/schwung-whatsapp) straight
 to your phone — without ever reaching for a laptop.
 
 Encoding is done by [shine](https://github.com/toots/shine), a fixed-point MP3
