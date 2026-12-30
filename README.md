@@ -120,6 +120,7 @@ export DEVICE=ableton@move.local   # or ableton@<your Move's IP address>
 ## Development
 
 ```bash
+./scripts/test.sh       # host tests (x86-64) in Docker: go test + mp3enc tests
 ./scripts/build.sh      # cross-build for the Move into dist/
 ./scripts/install.sh    # copy to the Move (DEVICE=…)
 ```
@@ -128,8 +129,22 @@ export DEVICE=ableton@move.local   # or ableton@<your Move's IP address>
   44.1k/16/stereo WAV and check the result (duration, decodable), plus the
   failure cases (8-bit, truncated header, odd sizes).
 - `go test` covers `mp3d`: path validation (outside `/data/UserData`, symlink
-  escapes, uppercase `.WAV`), busy handling, state-file transitions, and clean
-  shutdown on SIGTERM.
+  escapes, uppercase `.WAV`), busy handling, state-file transitions, clean
+  shutdown on SIGTERM, and the idle exit.
+
+### Release
+
+The version lives in both `module.json` and `release.json`. Bump both, commit
+and push, then:
+
+```bash
+./scripts/release.sh 0.1.0             # tests, builds and publishes the GitHub release
+./scripts/release.sh 0.1.0 --draft     # review on GitHub first
+```
+
+`release.sh` needs the GitHub CLI (`gh`, logged in) and Docker; it runs
+`./scripts/test.sh` and `./scripts/build.sh` first, then uploads
+`dist/wav2mp3-module.tar.gz` to release `v0.1.0` (see `--help` for options).
 
 ## Layout
 
@@ -141,7 +156,7 @@ service.sh                  service entry: exec's mp3d
 cmd/mp3d/                   the daemon: HTTP on 127.0.0.1:18471, job runner, state.json
 src/mp3enc.c                WAV header parsing + shine encode CLI
 third_party/shine/          vendored shine 4.0 sources + licence
-scripts/                    build.sh, install.sh, release.sh
+scripts/                    build.sh, test.sh, install.sh, release.sh
 PLAN.md                     design plan
 ```
 
