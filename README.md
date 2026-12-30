@@ -135,16 +135,17 @@ export DEVICE=ableton@move.local   # or ableton@<your Move's IP address>
 ### Release
 
 The version lives in both `module.json` and `release.json`. Bump both, commit
-and push, then:
+and push, then build and publish:
 
 ```bash
-./scripts/release.sh 0.1.0             # tests, builds and publishes the GitHub release
+./scripts/build.sh                     # cross-build into dist/ (Docker in WSL from Git Bash)
+./scripts/release.sh 0.1.0             # uploads dist/wav2mp3-module.tar.gz to GitHub release v0.1.0
 ./scripts/release.sh 0.1.0 --draft     # review on GitHub first
 ```
 
-`release.sh` needs the GitHub CLI (`gh`, logged in) and Docker; it runs
-`./scripts/test.sh` and `./scripts/build.sh` first, then uploads
-`dist/wav2mp3-module.tar.gz` to release `v0.1.0` (see `--help` for options).
+`release.sh` needs the GitHub CLI (`gh`, logged in). It uploads the tarball
+already in `dist/`; pass `--build` and/or `--test` to run `scripts/build.sh`
+and `scripts/test.sh` first.
 
 ## Layout
 
