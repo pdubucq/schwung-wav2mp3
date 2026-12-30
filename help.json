@@ -1,0 +1,94 @@
+{
+  "title": "WAV to MP3",
+  "children": [
+    {
+      "title": "Overview",
+      "lines": [
+        "Turn WAV files on the",
+        "Move into 192 kbps MP3",
+        "files, on the device",
+        "itself.",
+        "",
+        "Every MP3 is saved in",
+        "UserLibrary/mp3. The",
+        "WAV is left untouched."
+      ]
+    },
+    {
+      "title": "Browse",
+      "lines": [
+        "Starts in your User",
+        "Library folder.",
+        "",
+        "Folders are listed",
+        "first, then the .wav",
+        "files in this folder.",
+        "Other files are hidden.",
+        "",
+        "Jog wheel: scroll",
+        "Jog click: open folder",
+        " or select a WAV",
+        "Back: up one folder"
+      ]
+    },
+    {
+      "title": "Convert",
+      "lines": [
+        "Select a .wav file to",
+        "encode it.",
+        "",
+        "If a .mp3 with the",
+        "same name already",
+        "exists you are asked",
+        "to confirm.",
+        "",
+        "Progress is shown while",
+        "encoding, then the",
+        "result."
+      ]
+    },
+    {
+      "title": "Output",
+      "lines": [
+        "All MP3s are saved in",
+        "UserLibrary/mp3 with",
+        "the WAV's name and a",
+        ".mp3 extension. WAVs",
+        "with the same name",
+        "share one MP3.",
+        "",
+        "Click on the result to",
+        "go back to the browser."
+      ]
+    },
+    {
+      "title": "Bitrate",
+      "lines": [
+        "Always 192 kbps CBR.",
+        "",
+        "There is no setting to",
+        "change it.",
+        "",
+        "A five-minute song is",
+        "about 7 MB instead of",
+        "about 50 MB as WAV."
+      ]
+    },
+    {
+      "title": "Service",
+      "lines": [
+        "Encoding runs in a",
+        "background service that",
+        "the tool starts when",
+        "needed and that stops",
+        "again when idle.",
+        "",
+        "If you switch the",
+        "service off, the tool",
+        "says so. Enable it on",
+        "the module page in",
+        "Schwung Manager."
+      ]
+    }
+  ]
+}

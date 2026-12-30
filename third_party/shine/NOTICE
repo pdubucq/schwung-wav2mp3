@@ -1,0 +1,32 @@
+shine 4.0.1
+===========
+
+This directory contains the unmodified libshine sources taken from upstream:
+
+    https://github.com/toots/shine
+    tag v4.0.1
+    commit bc6e1899a170a0f6f37a61da19453e86aaa1ff73
+
+Files under src/lib/ and README.md are copied verbatim from that tag; LICENSE is
+upstream's COPYING file.
+
+Licence
+-------
+
+shine is free software: you can redistribute it and/or modify it under the terms
+of the GNU Library General Public License (LGPL) as published by the Free
+Software Foundation, version 2 of the License or (at your option) any later
+version. See LICENSE for the full text.
+
+Modifications
+-------------
+
+None. The sources in src/lib/ are byte-for-byte upstream.
+
+Linking
+-------
+
+mp3enc is statically linked against shine. The complete corresponding source
+for shine is vendored in this directory, and the same sources are available
+from the upstream URL and tag above. The build can relink mp3enc against a
+modified shine by replacing the files in src/lib/ and running scripts/build.sh.

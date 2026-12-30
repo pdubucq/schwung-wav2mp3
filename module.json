@@ -1,0 +1,10 @@
+{
+  "id": "wav2mp3",
+  "name": "WAV to MP3",
+  "version": "0.1.0",
+  "abbrev": "MP3",
+  "component_type": "tool",
+  "min_host_version": "1.12.0",
+  "tool_config": { "interactive": true, "skip_file_browser": true },
+  "service": { "exec": "service.sh" }
+}

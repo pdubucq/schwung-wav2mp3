@@ -1,0 +1,5 @@
+# This project targets the Ableton Move (Linux). Keep text files LF so shell
+# scripts and service.sh work on the device regardless of the host platform.
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
